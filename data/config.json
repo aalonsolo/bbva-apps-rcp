@@ -1,0 +1,14 @@
+{
+    "free_navigation": true,
+    "logo_black_src": "prj/logo-santander-black.png",
+    "logo_white_src": "prj/Campus_RGB_white.png",
+    "logo_color_src": "prj/Campus_RGB.png",
+    "minimized_logo_white_src": "prj/minimized-logo-santander-white.png",
+    "menu_bg": "prj/fondos/bbva-oficina.png",
+    "langs": [
+        {
+            "code": "es",
+            "display": "ES"
+        }
+    ]
+}   

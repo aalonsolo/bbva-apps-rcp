@@ -1,0 +1,10 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+	<title>Proyecto nuevo</title>
+	<style>
+		.s0 { fill: #000000 } 
+	</style>
+	<path id="Background" fill-rule="evenodd" class="s0" d="m0 35.7c0-19.7 16-35.7 35.7-35.7h143.6c19.7 0 35.7 16 35.7 35.7v143.6c0 19.7-16 35.7-35.7 35.7h-143.6c-19.7 0-35.7-16-35.7-35.7z"/>
+	<path id="Layer 1" fill-rule="evenodd" class="s0" d="m285 35.7c0-19.7 16-35.7 35.7-35.7h143.6c19.7 0 35.7 16 35.7 35.7v143.6c0 19.7-16 35.7-35.7 35.7h-143.6c-19.7 0-35.7-16-35.7-35.7z"/>
+	<path id="Background copy" fill-rule="evenodd" class="s0" d="m0 320.7c0-19.7 16-35.7 35.7-35.7h143.6c19.7 0 35.7 16 35.7 35.7v143.6c0 19.7-16 35.7-35.7 35.7h-143.6c-19.7 0-35.7-16-35.7-35.7z"/>
+	<path id="Background copy 2" fill-rule="evenodd" class="s0" d="m285 320.7c0-19.7 16-35.7 35.7-35.7h143.6c19.7 0 35.7 16 35.7 35.7v143.6c0 19.7-16 35.7-35.7 35.7h-143.6c-19.7 0-35.7-16-35.7-35.7z"/>
+</svg>

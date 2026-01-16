@@ -1,0 +1,260 @@
+:root {
+    --main-color: #001391;
+    --main-color-text: white;
+    --secondary-color: #7d7d7d;
+}
+
+/* LEARNIFY LOGO INICIO */
+
+.p-learnify__background .logo-app {
+
+    position: absolute;
+    z-index: 1000;
+
+    /*
+    ELEGIR UNA DE LAS SIGUIENTES OPCIONES:
+
+    OPCION 1: COLOR ORIGINAL (NO SE HACE NADA)
+
+    OPCION 2: LOGO NEGRO
+    filter: brightness(0%);
+
+    OPCION 3: LOGO BLANCO*/
+    filter: brightness(0) invert(1) !important;
+
+}
+
+/* LEARNIFY LOGO FIN */
+
+/* MENÚ INICIO */
+.menu-logo {
+    max-width: 170px;
+}
+
+.l-main--backdrop::before {
+    background-color: unset;
+}
+
+.l-course-progress__subtitle {
+    color: var(--main-color);
+}
+
+.l-course-progress__completed {
+    background-color: var(--main-color);
+}
+
+.c-progress__bar__complete span {
+    background-color: var(--main-color);
+}
+
+.c-card--active .c-card__link {
+    background: #ffffffa6;
+    backdrop-filter: unset;
+}
+
+.c-card__link:hover {
+    background: #ffffff70;
+    backdrop-filter: unset;
+}
+
+.c-card__link--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.c-card__link--disabled:hover {
+    background: none;
+}
+
+.c-card--disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.c-icon--variant1 {
+    background: #ffffffa6;
+}
+
+.c-icon--variant2 {
+    background: #ffffffa6;
+}
+
+.c-card.c-card--active>.c-card__link>.c-card__body>.c-card__title {
+    color: #000;
+}
+
+.c-card>.c-card__link>.c-card__body>.c-progress>.c-progress__bar>.c-progress__bar__percent {
+    color: #FFF;
+}
+
+.c-card.c-card--active>.c-card__link>.c-card__body>.c-progress>.c-progress__bar>.c-progress__bar__percent {
+    color: #000;
+}
+
+.c-popover {
+    background-color: #ffffff70;
+}
+
+.c-popover__arrow {
+    border-bottom-color: #ffffff70;
+}
+
+.c-popover .c-card__link {
+    background-color: unset;
+    backdrop-filter: unset;
+}
+
+.c-popover .c-popover__content .c-card__title {
+    color: #000;
+}
+
+/* MENÚ FIN */
+
+/* SIDEBAR INICIO */
+.l-sidebar__logo {
+    background-color: var(--main-color);
+    color: var(--main-color-text)
+}
+
+.l-sidebar__progress__completed {
+    background-color: var(--secondary-color);
+}
+
+.l-sidebar__divider {
+    background-color: var(--progress-complete, rgba(0, 0, 0, 0.2));
+}
+
+/* SIDEBAR FIN */
+
+/* FOOTER INICIO */
+.c-button--santander {
+    --button-background: var(--main-color);
+    --button-border-color: var(--main-color);
+    --button-color: color-contrast(var(--main-color));
+}
+
+.c-button--santander:hover {
+    --button-background: var(--main-color);
+    --button-border-color: var(--main-color);
+    --button-color: color-contrast(var(--main-color));
+}
+
+.c-button--santander:focus {
+    --button-color: color-contrast(var(--main-color));
+}
+
+.c-button--santander:active {
+    --button-background: var(--main-color);
+    --button-border-color: var(--main-color);
+    --button-color: color-contrast(var(--main-color));
+}
+
+.c-button--santander.c-button--outline {
+    --button-background: transparent;
+    --button-border-color: var(--main-color);
+    --button-color: var(--main-color);
+}
+
+.c-button--santander.c-button--outline:hover {
+    --button-background: transparent;
+    --button-border-color: var(--main-color);
+    --button-color: var(--main-color);
+}
+
+.c-button--santander.c-button--outline:focus {
+    --button-color: var(--main-color);
+}
+
+.c-button--santander.c-button--outline:active {
+    --button-background: transparent;
+    --button-border-color: var(--main-color);
+    --button-color: var(--main-color);
+}
+
+/* FOOTER FIN */
+
+/* CONTENIDOS INICIO */
+.hashtag {
+    font-weight: 500;
+}
+
+.t-learntok .hashtag {
+    color: black!important;
+}
+
+.t-twilearn .hashtag {
+    color: #1d9bf0;
+}
+
+.t-learnin .hashtag {
+    color: #0a66c2;
+}
+
+.t-instalearn .hashtag {
+    color: #00376b;
+}
+.p-learntok__tags {
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 22px;
+    color: var(--main-color)!important;
+    font-family: var(--font-primary);
+    white-space: normal;
+}
+.p-learntok__tag {
+    display: block;
+    color: #0a66c2!important;
+     font-size: 16px!important;
+     font-family: "BentonSans";
+}
+.p-learntok__author__title {
+    font-family: "BentonSans";
+}
+.p-learnify__title h3 {
+    color: #1d9bf0;
+}
+.p-learnify__title h2 {
+    color: #2cdddc;
+}
+.p-learnify__episode {
+    color: #fff;
+}
+.p-learnify__tab--selected {
+    color: #1d9bf0;
+}
+.p-duolearn__num {
+    display: none;
+}
+/* CONTENIDOS FIN */
+
+/* GENERIC SCREEN INICIO */
+
+.p-generic-screen--card .p-card__header {
+    background-color: var(--main-color);
+}
+
+.p-generic-screen--card .p-card__body__text {
+    background-color: rgba(255, 0, 0, 0.6);
+}
+
+/* GENERIC SCREEN FIN */
+
+.progress-line[data-v-d61bcca8] {
+    position: absolute;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background-color: var(--main-color) !important;
+}
+
+.p-learnify__background {
+    background-color: var(--main-color) !important;
+}
+
+.p-learnify__divider {
+    background-color: var(--main-color) !important;
+}
+
+.t-learnify .c-button--santander {
+    --main-color: #3f69c4;
+}

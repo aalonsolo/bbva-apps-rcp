@@ -1,0 +1,307 @@
+{
+  "course": {
+    "title": "Psicosoft",
+    "subtitle": "Construyendo relaciones duraderas"
+  },
+  "modules": [
+    {
+      "id": 0,
+      "icon": "prj/icons/Icono_0.svg",
+      "title": "Introducción",
+      "description": "",
+      "sections": [
+        {
+          "id": 0,
+          "icon": "prj/icons/Learntok-Default.svg",
+          "title": "Aprender a construir, no solo a vender ",
+          "description": "",
+          "activities": [
+            {
+              "id": 0,
+              "activity_type": "MENU",
+              "welcome_message": {
+                "m_avatar": "prj/avatar_Tutora.png",
+                "m_autor": "Tutora BBVA",
+                "m_text": "¡Te doy la bienvenida al curso <strong>Construyendo relaciones duraderas</strong>!",
+                "m_popover": true
+              },
+              "default_message": {
+                "m_avatar": "prj/avatar_Tutora.png",
+                "m_autor": "Tutora BBVA",
+                "m_text": "Sigue explorando los contenidos para finalizar el módulo 1."
+              }
+            },
+            {
+              "id": 1,
+              "activity_type": "LEARNTOK",
+              "navigation": {
+                "btn_prev_hidden": false,
+                "btn_prev_disabled": false,
+                "btn_next_hidden": false,
+                "btn_next_disabled": false,
+                "pagination_hidden": false
+              },
+              "content": [
+                {
+                  "c_user": {
+                    "u_avatar_src": "prj/avatar-8-vicky.png",
+                    "u_username": "Laura Trainer",
+                    "u_name": "@laura_t"
+                  },
+                  "c_video": {
+                    "v_src": "prj/0-1-video.m4v",
+                    "v_poster":"prj/0-1-poster.png"
+                  },
+                  "c_desc": "Aprender a construir, no solo a vender",
+                  "c_hashtags": [
+                    "#bbva #clientes #acompañar #7_atributos"
+                  ],
+                  "c_song": "Building Song",
+                  "c_comments": [
+                    {
+                      "cm_user": {
+                        "u_avatar_src": "prj/avatar_Tutora.png",
+                        "u_name": "Tutora BBVA"
+                      },
+                      "cm_content": "En este curso profundizaremos en los 7 atributos del Gestor BBVA que ha comentado Laura en su vídeo. ¿Quieres empezar a conocerlos?",
+                      "cm_days": "hace 2 minuto(s)"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "icon": "prj/icons/icono_1.svg",
+      "title": "Proactividad",
+      "description": "",
+      "sections": [
+        {
+          "id": 0,
+          "icon": "prj/icons/Learntok-Default.svg",
+          "title": "Ir un paso por delante  ",
+          "description": "",
+          "activities": [
+            {
+              "id": 0,
+              "activity_type": "MENU",
+              "welcome_message": {
+                "m_avatar": "prj/avatar_Tutora.png",
+                "m_autor": "Tutora BBVA",
+                "m_text": "¡Comenzamos el segundo módulo, que dedicaremos a la <strong>Proactividad</strong>!",
+                "m_popover": true
+              },
+              "default_message": {
+                "m_avatar": "prj/avatar-tutor_emir.png",
+                "m_autor": "Tutor",
+                "m_text": "Sigue explorando los contenidos para finalizar el módulo 2."
+              }
+            },
+            {
+              "id": 1,
+              "activity_type": "LEARNTOK",
+              "navigation": {
+                "btn_prev_hidden": false,
+                "btn_prev_disabled": false,
+                "btn_next_hidden": false,
+                "btn_next_disabled": false,
+                "pagination_hidden": false
+              },
+              "content": [
+                {
+                  "c_user": {
+                    "u_avatar_src": "prj/avatar-8-vicky.png",
+                    "u_username": "Laura Trainer",
+                    "u_name": "@laura_t"
+                  },
+                  "c_video": {
+                    "v_src": "prj/1-1-video.m4v",
+                    "v_poster":"prj/1-1-poster.jpg"
+                  },
+                  "c_desc": "Ir un paso por delante ",
+                  "c_hashtags": [
+                    "#bbva #gestor #proactividad #adelantarse"
+                  ],
+                  "c_song": "Proactivity Song",
+                  "c_comments": [
+                    
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "icon": "prj/icons/Learnin-Default.svg",
+          "title": "Cuando llegas antes de que el cliente te llame",
+          "description": "",
+          "activities": [
+            {
+              "id": 0,
+              "activity_type": "LEARNIN",
+              "content": [
+                {
+                  "c_user": {
+                    "u_avatar_src": "prj/avatar_Tutora.png",
+                    "u_name": "Juan Romero",
+                    "u_desc": "Mentor"
+                  },
+                  "c_desc": "<h2>Cuando llegas antes de que el cliente te llame</h2><br><div style='display:inline-flex;'><span style='margin-right:20px;'><img src='prj/1-2.jpg' width='200px'></span><span> En este trabajo, si esperas a que el cliente te pida ayuda, ya llegas tarde. La proactividad no es correr, es cuidar antes.<br><br>A veces basta con detectar una señal y adelantarte con una propuesta útil. <strong>No es insistencia: es atención.</strong><br><br><span style='background-color:#001390; color:#ffffff; padding:0.5rem; border-radius:1rem;font-weight:bold;font-family: TiemposHeadline;'>Anticiparse es cuidar, no presionar.</span></span></div> ",
+                  "c_time_published": "4 horas",
+                  "c_likes_count": "35",
+                  "c_comments_count": "20",
+                  "c_shared_count": "3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "icon": "prj/icons/Youlearn-Default.svg",
+          "title": "Cómo anticiparte con valor",
+          "activities": [
+            {
+              "id": 0,
+              "activity_type": "LEARNTUBE",
+              "content": [
+                {
+                  "c_video": {
+                    "v_src": "prj/Youlearn-Proactividad.mp4",
+                    "v_poster":"prj/1-3-poster.jpg"
+                  },
+                  "c_user": {
+                    "u_avatar_src": "prj/icons/youlearn-proactividad.svg",
+                    "u_name": "YouLearn Proactividad"
+                  },
+                  "c_title": "Cómo anticiparte con valor",
+                  "c_desc":"En este vídeo veremos cómo ser proactivo con los clientes en tres sencillos pasos.",
+                  "c_views_count": "18.547",
+                  "c_date": "20 nov 2025"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "icon": "prj/icons/Learnify_Default.svg",
+          "title": "El cliente que no tuvo que preocuparse ",
+          "activities": [
+            {
+              "id": 0,
+              "activity_type": "LEARNIFY",
+              "content": [
+                {
+                  "c_img_src": "prj/podcast.jpg",
+                  "c_color": "red",
+                  "c_title": "El cliente que no tuvo que preocuparse",
+                  "c_subtitle": "Podcast: \"Historias que inspiran\"",
+                  "c_desc": "En el podcast de hoy entrevistamos a Laura, gestora de BBVA que nos cuenta una interesante historia de proactividad.",
+                  "c_transcription": "LOCUTOR: Bienvenidos a Historias que inspiran, el espacio donde compartimos experiencias reales que nos recuerdan el valor de construir relaciones duraderas.<br>Hoy hablaremos de algo muy simple… pero muy poderoso: qué pasa cuando piensas por tu cliente antes de que él lo haga. Hoy tenemos con nosotros a Laura, gestora con muchos años de experiencia en BBVA. Laura, ¿nos cuentas esa historia que siempre recuerdas?<br>INVITADA (Laura): Claro. Siempre recordaré a Carlos, un cliente con el que trabajo desde hace años. Cada trimestre revisaba su depósito y, sin falta, me llamaba justo el día que vencía.<br>LOCUTOR: Suena como una rutina muy establecida. ¿Qué cambió?<br>INVITADA (Laura): Un día decidí cambiar la dinámica. Vi su alerta antes de que él me llamara y pensé: “¿Y si esta vez me adelanto?” Así que le propuse una alternativa antes de que me contactara.<br>LOCUTOR: ¿Y cómo reaccionó Carlos?<br>INVITADA (Laura): Se rió y me dijo: “¡Qué gusto da que pienses por mí!” Ese día entendí que ser proactiva no es hacer más, sino pensar mejor. Y que la tranquilidad de un cliente vale más que cualquier cierre.<br>LOCUTOR: Qué gran enseñanza, Laura. En pocas palabras, cuando un cliente siente que piensas por él…<br>INVITADA (Laura): …siente que realmente le importas.<br>LOCUTOR: Gracias por acompañarnos en este episodio. Hasta la próxima, en Historias que inspiran.",
+                  "c_audio_src": "prj/1-3-podcast.mp3",
+                  "c_date": "noviembre 2025"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "icon": "prj/icons/TestLearn-Default.svg",
+          "title": "CASO PRÁCTICO: El cliente silencioso",
+          "uncompleted_message": "Antes de avanzar debes enviar tu respuesta",
+          "activities": [
+            {
+              "id": 1,
+              "activity_type": "DUOLEARN",
+              "content": [
+                {
+                  "c_id": "2.1",
+                  "c_type": "TEST_TYPE",
+                  "c_options_type": "SINGLE_OPTION",
+                  "c_title": "Un cliente con el que no hablas desde hace meses recibe una transferencia grande. ¿Qué haces?",
+                  "c_instructions": "Selecciona la respuesta correcta.",
+                  "c_options_order_random": false,
+                  "c_options": [
+                    {
+                      "o_title": "Esperas a que te llame",
+                      "o_correct": false
+                    },
+                    {
+                      "o_title": "Le envías un correo genérico sobre nuevos fondos",
+                      "o_correct": false
+                    },
+                    {
+                      "o_title": "Le llamas para interesarte y ofrecerle una alternativa de inversión ajustada",
+                      "o_correct": true
+                    }
+                  ],
+                  "c_feedback_ok": "Elegir esta opción demuestra auténtica proactividad BBVA: personalizas, te adelantas y ofreces valor sin invadir.",
+                  "c_feedback_ko": "¡No es correcto! La opción correcta es la tercera, que demuestra auténtica proactividad BBVA: personalizas, te adelantas y ofreces valor sin invadir."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "icon": "prj/icons/Learnin-Default.svg",
+          "title": "La proactividad no se nota cuando vendes",
+          "description": "",
+          "activities": [
+            {
+              "id": 0,
+              "activity_type": "LEARNIN",
+              "content": [
+                {
+                  "c_user": {
+                    "u_avatar_src": "prj/avatar_Tutora.png",
+                    "u_name": "Tutora BBVA",
+                    "u_desc": "Formadora de Proactividad"
+                  },
+                  "c_desc": "<img src='prj/1-4.png' width='100%'><br><br><center><h2>La proactividad no se nota cuando vendes</h2><br><h2>Se nota cuando el cliente siente que ya no tiene que preocuparse</h2></center> ",
+                  "c_time_published": "4 horas",
+                  "c_likes_count": "35",
+                  "c_comments_count": "20",
+                  "c_shared_count": "3"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 6,
+          "icon": "prj/icons/everlearn-default.svg",
+          "title": "El desafío de la IA",
+          "activities": [
+            {
+              "id": 0,
+              "activity_type": "EVERLEARN",
+              "title": "El desafío de la IA",
+              "content": [
+                {
+                  "c_type": "PARAGRAPH",
+                  "c_text": "<div style='display:inline-flex;vertical-align:center;'></span><span><font style='color:#1d9bf0; font-weight:bold;'>Elige un cliente esta semana al que puedas sorprender con una propuesta o gesto antes de que te lo pida.<br>Cuéntale a la IA qué hiciste, cómo reaccionó y qué aprendiste de ello.</font></span><span style='margin-left:20px;'><img src='prj/1-6.jpg' width='200px'></div>"
+                }
+                
+              ],
+              "questions": [
+               
+                {
+                  "q_text": "Detalla aquí tu respuesta",
+                  "q_type": "TEXTAREA"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
