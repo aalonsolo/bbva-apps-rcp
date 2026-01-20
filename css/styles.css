@@ -1982,3 +1982,17 @@ ul {
     display: none !important;
   }
 }
+
+.t-menu .c-course-info__title {
+  margin-bottom: 0px!important;
+}
+
+.c-course-info__subtitle {
+  font-size: 1.4rem!important;
+  font-weight: 500!important;
+  color: #8BE1E9 !important;
+}
+
+.l-header__copy_subtitle {
+ color: #8BE1E9 !important;
+}
