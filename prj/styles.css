@@ -258,3 +258,34 @@
 .t-learnify .c-button--santander {
     --main-color: #3f69c4;
 }
+
+.p-learntok__author__title {
+    
+    font-size: 16px!important;
+}
+
+.negrita-principal {
+    font-size: 1.3rem;
+    font-weight: bold!important;
+    color: var(--main-color)!important;
+    font-family: var(--font-primary);
+}
+
+.c-module__title__pretitle {
+display: none!important;
+}
+
+.c-module__home-icon {
+    display: none!important;
+
+}
+
+/*Instalearn*/
+.p-instalearn {
+  max-width: 50vw !important;
+}
+.p-instalearn__likes__avatar img {
+  
+    object-fit: fill!important;
+   
+}
