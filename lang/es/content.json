@@ -22,7 +22,7 @@
               "welcome_message": {
                 "m_avatar": "prj/avatar-carlos.png",
                 "m_autor": "Carlos Sánchez",
-                "m_text": "¡Te doy la bienvenida al curso <strong>Construyendo relaciones duraderas</strong>!",
+                "m_text": "¡Te doy la bienvenida al módulo 1: ¿Qué hago con el cliente?, del curso <strong>Construyendo relaciones duraderas</strong>!",
                 "m_popover": true
               },
               "default_message": {
@@ -50,7 +50,9 @@
                   },
                   "c_video": {
                     "v_src": "prj/0-1-video.m4v",
-                    "v_poster":"prj/0-1-poster.png"
+                    "v_poster":"prj/videos/poster-v.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_desc": "Aprender a construir, no solo a vender",
                   "c_hashtags": [
@@ -113,7 +115,9 @@
                   },
                   "c_video": {
                     "v_src": "prj/1-1-video.m4v",
-                    "v_poster":"prj/1-1-poster.jpg"
+                    "v_poster":"prj/videos/poster-v.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_desc": "Ir un paso por delante ",
                   "c_hashtags": [
@@ -140,8 +144,8 @@
               "content": [
                 {
                   "c_user": {
-                    "u_avatar_src": "prj/avatar-carlos.png",
-                    "u_name": "Carlos Sánchez",
+                    "u_avatar_src": "prj/avatares/avatar-juan-romero.png",
+                    "u_name": "Juan Romero",
                     "u_desc": "Gestor Comercial"
                   },
                   "c_desc": "<h2>Cuando llegas antes de que el cliente te llame</h2><br><div style='display:inline-flex;'><span style='margin-right:20px;'><img src='prj/1-2.jpg' width='200px'></span><span> En este trabajo, si esperas a que el cliente te pida ayuda, ya llegas tarde. La proactividad no es correr, es cuidar antes.<br><br>A veces basta con detectar una señal y adelantarte con una propuesta útil. <strong>No es insistencia: es atención.</strong><br><br><span style='background-color:#001390; color:#ffffff; padding:0.5rem; border-radius:1rem;font-weight:bold;font-family: TiemposHeadline;'>Anticiparse es cuidar, no presionar.</span></span></div> ",
@@ -152,7 +156,7 @@
                   "c_comments": [
                     {
                       "cm_user": {
-                        "u_avatar_src": "prj/avatar_Tutora.png",
+                        "u_avatar_src": "prj/avatares/avatar-ana-martinez.png",
                         "u_name": "Ana Martínez / Gestora Comercial"
                       },
                       "cm_content": "Totalmente de acuerdo. Muchas veces una llamada a tiempo evita problemas mayores y refuerza muchísimo la confianza del cliente.",
@@ -160,7 +164,7 @@
                     },
                     {
                       "cm_user": {
-                        "u_avatar_src": "prj/avatar-1-juan.png",
+                        "u_avatar_src": "prj/avatares/avatar-carlos-gomez.png",
                         "u_name": "Carlos Gómez / Director Oficina"
                       },
                       "cm_content": "Me quedo con la idea de “no es insistencia, es atención”. Cambia por completo la forma de entender la proactividad.",
@@ -168,7 +172,7 @@
                     },
                     {
                       "cm_user": {
-                        "u_avatar_src": "prj/avatar-8-vicky.png",
+                        "u_avatar_src": "prj/avatares/avatar-maria-lopez.png",
                         "u_name": "María López / Gestora Comercial"
                       },
                       "cm_content": "Anticiparse también es escuchar bien. Cuando entiendes al cliente, sabes cuándo aportar valor sin invadir",
@@ -192,8 +196,10 @@
               "content": [
                 {
                   "c_video": {
-                    "v_src": "prj/Youlearn-Proactividad.mp4",
-                    "v_poster":"prj/1-3-poster.jpg"
+                    "v_src": "prj/videos/youlearn-1.m4v",
+                    "v_poster":"prj/videos/poster-h.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_user": {
                     "u_avatar_src": "prj/icons/youlearn-proactividad.svg",
@@ -202,7 +208,7 @@
                   "c_title": "Cómo anticiparte con valor",
                   "c_desc":"En este vídeo veremos cómo ser proactivo con los clientes en tres sencillos pasos.",
                   "c_views_count": "18.547",
-                  "c_date": "20 nov 2025"
+                  "c_date": "enero 2026"
                 }
               ]
             }
@@ -221,7 +227,7 @@
                   "c_img_src": "prj/podcast.jpg",
                   "c_color": "red",
                   "c_title": "El cliente que no tuvo que preocuparse",
-                  "c_subtitle": "Podcast: \"Relaciones que inspiran\"",
+                  "c_subtitle": "Podcast: \"Relaciones que Inspiran\"",
                   "c_desc": "En el podcast de hoy entrevistamos a Fernando, gestor de BBVA que nos cuenta una interesante historia de proactividad.",
                   "c_transcription": "Bienvenidos a Relaciones que Inspiran, el espacio donde compartimos experiencias reales que nos recuerdan el valor de construir relaciones duraderas.<br>Hoy hablaremos de algo muy simple... pero muy poderoso: qué ocurre cuando eres capaz de anticiparte al cliente. Hoy tenemos con nosotros a Fernando Ruiz, gestor con muchos años de experiencia en BBVA. Fernando, ¿nos cuentas esa historia que siempre recuerdas?<br>INVITADO (Fernando): Claro. Siempre recordaré a Julio, un cliente con el que trabajo desde hace años. Cada trimestre revisaba sus inversiones y, sin falta, se ponía en contacto conmigo.<br>LOCUTOR: Suena como una rutina muy establecida. ¿Qué cambió?<br>INVITADO (Fernando): Un día decidí cambiar la dinámica. Pensé: “¿Y si esta vez me adelanto?”, y creé una acción para contactar con él antes de que llamara. Cuando lo hice, le propuse una alternativa de inversión.<br>LOCUTOR: ¿Y cómo reaccionó Julio?<br>INVITADO (Fernando): Se rio y me dijo: “¡Qué gusto da que pienses por mí!” Ese día entendí que ser proactivo no es hacer más, sino pensar mejor. Y que la tranquilidad de un cliente vale más que cualquier cierre.<br>LOCUTOR: Qué gran enseñanza, Fernando. En pocas palabras, cuando un cliente siente que piensas por él...<br>INVITADO (Fernando): ...siente que realmente le importas.<br>LOCUTOR: Gracias por acompañarnos en este episodio. Hasta la próxima, en Relaciones que Inspiran.",
                   "c_audio_src": "prj/audios/1-3-podcast.mp3",
@@ -234,7 +240,7 @@
         {
           "id": 4,
           "icon": "prj/icons/TestLearn-Default.svg",
-          "title": "CASO PRÁCTICO: El cliente silencioso",
+          "title": "El cliente silencioso",
           "uncompleted_message": "Antes de avanzar debes enviar tu respuesta",
           "activities": [
             {
@@ -255,7 +261,7 @@
                   "c_id": "2.1",
                   "c_type": "TEST_TYPE",
                   "c_options_type": "SINGLE_OPTION",
-                  "c_title": "Un cliente con el que no hablas desde hace meses recibe una transferencia grande. ¿Qué haces?",
+                  "c_title": "Un cliente con el que no hablas desde hace meses recibe una transferencia importante. ¿Qué haces?",
                   "c_instructions": "Selecciona la respuesta correcta.",
                   "c_options_order_random": false,
                   "c_options": [
@@ -356,7 +362,9 @@
                   },
                   "c_video": {
                     "v_src": "prj/1-6-video.m4v",
-                    "v_poster":"prj/1-6-poster.jpg"
+                    "v_poster":"prj/videos/poster-v.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_desc": "Cómo obtener una visión extra con la IA ",
                   "c_hashtags": [
@@ -390,7 +398,7 @@
               "questions": [
                
                 {
-                  "q_text": "<strong>Detalla aquí tu respuesta:</strong>",
+                  "q_text": "<strong>Pega aquí la respuesta que has obtenido de la IA</strong>",
                   "q_type": "TEXTAREA"
                 }
               ]
@@ -445,7 +453,9 @@
                   },
                   "c_video": {
                     "v_src": "prj/2-1-video.m4v",
-                    "v_poster":"prj/2-1-poster.jpg"
+                    "v_poster":"prj/videos/poster-v.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_desc": "Ver al cliente como un todo",
                   "c_hashtags": [
@@ -471,8 +481,10 @@
               "content": [
                 {
                   "c_video": {
-                    "v_src": "prj/Youlearn-asesoramiento.mp4",
-                    "v_poster":"prj/1-3-poster.jpg"
+                    "v_src": "prj/videos/youlearn-2.m4v",
+                    "v_poster":"prj/videos/poster-h.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_user": {
                     "u_avatar_src": "prj/icons/youlearn-proactividad.svg",
@@ -481,7 +493,7 @@
                   "c_title": "Cómo hacer un asesoramiento integral sin abrumar",
                   "c_desc":"En este vídeo veremos cómo cada conversación es una oportunidad para ofrecer una visión global, si sabes escuchar más allá de las palabras.",
                   "c_views_count": "18.547",
-                  "c_date": "15 ene 2026"
+                  "c_date": "enero 2026"
                 }
               ]
             }
@@ -500,7 +512,7 @@
                   "c_img_src": "prj/podcast.jpg",
                   "c_color": "red",
                   "c_title": "Una clienta vino cuando vencía su seguro de hogar",
-                  "c_subtitle": "Podcast: \"Relaciones que inspiran\"",
+                  "c_subtitle": "Podcast: \"Relaciones que Inspiran\"",
                   "c_desc": "En el podcast de hoy entrevistamos a Belén, gestora de BBVA que nos revela la importancia que tiene escuchar al cliente.",
                   "c_transcription": "LOCUTOR: Bienvenidos de nuevo a Relaciones que Inspiran, el espacio donde conversamos sobre esos momentos que nos recuerdan la fuerza de acompañar a nuestros clientes desde lo que realmente importa. Hoy hablaremos de algo esencial: cómo escuchar puede abrir puertas que ni imaginábamos. Y para eso, nos acompaña Belén Carpintero, asesora con una mirada muy humana del acompañamiento financiero. Belén, ¿nos compartes esa historia que siempre llevas contigo?<br>INVITADA (Belén): Claro. Recuerdo a una clienta que vino un día simplemente porque vencía su seguro de hogar. Era, en principio, una operación rápida, rutinaria.<br>LOCUTOR: Pero por lo que nos anticipas... algo cambió en ese encuentro.<br>INVITADA (Belén): Sí. En vez de empezar hablando del precio o de las coberturas, le pregunté qué era lo que realmente quería proteger. Y ahí apareció una conversación totalmente distinta.<br>Me contó que, además de su casa, le preocupaba mucho el ahorro que estaba construyendo para su hijo. Ese detalle abrió un mundo nuevo: pasamos de una renovación aislada a una planificación familiar completa.<br>LOCUTOR: Suena a que la cita terminó siendo mucho más profunda de lo esperado.<br>INVITADA (Belén): Exacto. Y lo mejor es que no fue por insistir, ni por empujar nada. Fue por escuchar. Por dejar que ella marcara el ritmo y por conectar esos puntos invisibles que a veces ni los clientes ven.<br>LOCUTOR: Qué valiosa reflexión. En pocas palabras, ser asesora integral significa...<br>INVITADA (Belén): ...mirar más allá de la transacción y acompañar a la persona en todo lo que quiere construir.<br>LOCUTOR: Gracias Belén, por compartir esta historia tan reveladora. Y gracias a ustedes por acompañarnos en un nuevo episodio de Relaciones que Inspiran. ¡Hasta la próxima!",
                   "c_audio_src": "prj/audios/2-2-podcast.mp3",
@@ -513,7 +525,7 @@
         {
           "id": 3,
           "icon": "prj/icons/TestLearn-Default.svg",
-          "title": "Situación práctica: Asesoramiento integral",
+          "title": "Asesoramiento integral",
           "uncompleted_message": "Antes de avanzar debes enviar tu respuesta",
           "activities": [
             {
@@ -522,7 +534,7 @@
               "content": [
                 {
                   "c_img_src": "/assets/images/logo-duolearn.svg",
-                  "c_text": "<p class='negrita-principal'>SITUACIÓN PRÁCTICA</p>¿Qué te parece si te planteamos una nueva situación práctica? <br>En esta ocasión debes ver qué harías si un cliente pide información sobre un producto puntual."
+                  "c_text": "<p class='negrita-principal'>SITUACIÓN PRÁCTICA</p>¿Qué te parece si te planteamos una nueva situación práctica? <br>En esta ocasión debes reflexionar sobre qué harías si un cliente pide información sobre un producto puntual."
                 }
               ]
             },
@@ -570,7 +582,7 @@
                     "u_name": "Juan Romero",
                     "u_desc": "Gestor Comercial"
                   },
-                  "c_desc": "<center><div style='display:inline-flex; align-items: center;'><span><h2>Asesorar no es ofrecer más opciones, <br>es dar una visión más clara</h2></span><span style='margin-left:20px;'><img src='prj/2-4.jpg' width='200px'></span></div><br><hr><br>El cliente quiere <i>mejorar su ahorro</i>. <strong>¿Qué haces?</strong><br><img src='prj/down.svg' width='30px'><h2> Relacionas ahorro con inversión y protección.</h2><br><hr><br>Pide un <i>crédito puntual</i>. <strong>¿Qué haces?</strong> <br><img src='prj/down.svg' width='30px'><h2>Indagas en su proyecto y su futuro.</h2><br><hr><br>Te <i>agradece tu visión</i> global. <strong>¿Qué haces?</strong><br><img src='prj/down.svg' width='30px'><h2> Planificas el siguiente contacto (para mantener la relación)</h2>.</center>",
+                  "c_desc": "<center><div style='display:inline-flex; align-items: center;'><span><h2>Asesorar no es ofrecer más opciones, <br>es dar una visión más clara</h2></span><span style='margin-left:20px;'><img src='prj/2-4.jpg' width='200px'></span></div><br><hr><br>El cliente quiere <i>mejorar su ahorro</i>. <strong>¿Qué haces?</strong><br><img src='prj/down.svg' width='30px'><h2> Relacionas ahorro con inversión y protección</h2><br><hr><br>Pide un <i>crédito puntual</i>. <strong>¿Qué haces?</strong> <br><img src='prj/down.svg' width='30px'><h2>Indagas en su proyecto y su futuro</h2><br><hr><br>Te <i>agradece tu visión</i> global. <strong>¿Qué haces?</strong><br><img src='prj/down.svg' width='30px'><h2> Planificas el siguiente contacto (para mantener la relación)</h2></center>",
                   "c_time_published": "3 horas",
                   "c_likes_count": "19",
                   "c_comments_count": "12",
@@ -578,34 +590,26 @@
                   "c_comments": [
                     {
                       "cm_user": {
-                        "u_avatar_src": "prj/avatares/avatar-luis-sanchez.png",
-                        "u_name": "Luis Sánchez / Gestor Comercial"
+                        "u_avatar_src": "prj/avatares/avatar-sofia-herrera.png",
+                        "u_name": "Sofía Herrera / Directora Oficina"
                       },
-                      "cm_content": "Totalmente de acuerdo. Cuando el seguimiento es auténtico, el cliente no lo percibe como una acción comercial, sino como interés real.",
+                      "cm_content": "Exacto. A veces menos es más: no se trata de saturar con productos, sino de dar claridad y confianza.",
                       "cm_days": "hace 3 horas"
                     },
                     {
                       "cm_user": {
-                        "u_avatar_src": "prj/avatares/avatar-dolores-alvarez.png",
-                        "u_name": "María Dolores Álvarez  / Directora Comercial"
+                        "u_avatar_src": "prj/avatares/avatar-miguel-torres.png",
+                        "u_name": "Miguel Torres  / Gestor Comercial"
                       },
-                      "cm_content": "Me quedo con “estar presente en el momento justo”. A veces una llamada sin objetivo comercial es la que más refuerza la relación.",
+                      "cm_content": "Me gusta cómo enfatizas el seguimiento. La relación no termina cuando se cierra una operación, ahí es donde empieza.",
                       "cm_days": "hace 2 horas"
                     },
                     {
                       "cm_user": {
-                        "u_avatar_src": "prj/avatares/avatar-gustavo-raviña.png",
-                        "u_name": "Gustavo Raviña / Gestor Comercial"
+                        "u_avatar_src": "prj/avatares/avatar-laura-pena.png",
+                        "u_name": "Laura Peña / Gestora Comercial"
                       },
-                      "cm_content": "Exacto. El mejor seguimiento no interrumpe, acompaña. Y eso es lo que marca la diferencia a largo plazo.",
-                      "cm_days": "hace 2 horas"
-                    },
-                    {
-                      "cm_user": {
-                        "u_avatar_src": "prj/avatares/avatar-monica-justo.png",
-                        "u_name": "Mónica Justo / Gestora Comercial"
-                      },
-                      "cm_content": "Cuando el cliente siente tranquilidad y confianza, sabemos que el seguimiento está bien hecho. Gran reflexión.",
+                      "cm_content": "Totalmente. Entender el proyecto del cliente y documentar los pasos siguientes es lo que marca la diferencia en la fidelización.",
                       "cm_days": "hace 1 hora"
                     }
                   ]
@@ -633,7 +637,7 @@
               "questions": [
                
                 {
-                  "q_text": "<strong>Detalla aquí tu respuesta:</strong>",
+                  "q_text": "<strong>Pega aquí la respuesta que has obtenido de la IA</strong>",
                   "q_type": "TEXTAREA"
                 }
               ]
@@ -688,7 +692,9 @@
                   },
                   "c_video": {
                     "v_src": "prj/2-1-video.m4v",
-                    "v_poster":"prj/2-1-poster.jpg"
+                    "v_poster":"prj/videos/poster-v.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_desc": "La tecnología también puede ser cercana",
                   "c_hashtags": [
@@ -724,7 +730,7 @@
                       "c_fullscreen": true
                     }
                   ],
-                  "c_desc": "Cuando enseñas a usar la app BBVA, no solo enseñas una funcionalidad: regalas autonomía. Ser <span class='hashtag'>#innovador</span> es dar al cliente herramientas para sentirse capaz.",
+                  "c_desc": "<h2>La app también puede sonreír</h2>",
                   "c_liked_by_src": "prj/icons/ico-like.svg",
                   "c_liked_by": "Laura Peña",
                   "c_likes_count": "38",
@@ -745,17 +751,19 @@
               "content": [
                 {
                   "c_video": {
-                    "v_src": "prj/Youlearn-asesoramiento.mp4",
-                    "v_poster":"prj/1-3-poster.jpg"
+                    "v_src": "prj/videos/youlearn-3.m4v",
+                    "v_poster":"prj/videos/poster-h.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_user": {
                     "u_avatar_src": "prj/icons/youlearn-proactividad.svg",
                     "u_name": "YouLearn"
                   },
                   "c_title": "Cada dato digital es una oportunidad de cuidar al cliente",
-                  "c_desc":"En este vídeo veremos cómo Cada conversación es una oportunidad para ofrecer una visión global, si sabes escuchar más allá de las palabras.",
-                  "c_views_count": "18.547",
-                  "c_date": "15 ene 2026"
+                  "c_desc":"En este vídeo veremos tres formas de innovar desde la empatía.",
+                  "c_views_count": "8.270",
+                  "c_date": "enero 2026"
                 }
               ]
             }
@@ -774,9 +782,9 @@
                   "c_img_src": "prj/podcast.jpg",
                   "c_color": "red",
                   "c_title": "El clic que nos acercó",
-                  "c_subtitle": "Podcast: \"Relaciones que inspiran\"",
+                  "c_subtitle": "Podcast: \"Relaciones que Inspiran\"",
                   "c_desc": "En el podcast de hoy entrevistamos a Pedro, gestor de BBVA con una enorme vocación por acercar la tecnología a todos.",
-                  "c_transcription": "LOCUTOR: Bienvenidos de nuevo a Relaciones que Inspiran, el espacio donde conversamos sobre esos momentos que nos recuerdan la fuerza de acompañar a nuestros clientes desde lo que realmente importa. Hoy hablaremos de algo esencial: cómo escuchar puede abrir puertas que ni imaginábamos. Y para eso, nos acompaña Belén Carpintero, asesora con una mirada muy humana del acompañamiento financiero. Belén, ¿nos compartes esa historia que siempre llevas contigo?<br>INVITADA (Belén): Claro. Recuerdo a una clienta que vino un día simplemente porque vencía su seguro de hogar. Era, en principio, una operación rápida, rutinaria.<br>LOCUTOR: Pero por lo que nos anticipas... algo cambió en ese encuentro.<br>INVITADA (Belén): Sí. En vez de empezar hablando del precio o de las coberturas, le pregunté qué era lo que realmente quería proteger. Y ahí apareció una conversación totalmente distinta.<br>Me contó que, además de su casa, le preocupaba mucho el ahorro que estaba construyendo para su hijo. Ese detalle abrió un mundo nuevo: pasamos de una renovación aislada a una planificación familiar completa.<br>LOCUTOR: Suena a que la cita terminó siendo mucho más profunda de lo esperado.<br>INVITADA (Belén): Exacto. Y lo mejor es que no fue por insistir, ni por empujar nada. Fue por escuchar. Por dejar que ella marcara el ritmo y por conectar esos puntos invisibles que a veces ni los clientes ven.<br>LOCUTOR: Qué valiosa reflexión. En pocas palabras, ser asesora integral significa...<br>INVITADA (Belén): ...mirar más allá de la transacción y acompañar a la persona en todo lo que quiere construir.<br>LOCUTOR: Gracias Belén, por compartir esta historia tan reveladora. Y gracias a ustedes por acompañarnos en un nuevo episodio de Relaciones que Inspiran. ¡Hasta la próxima!",
+                  "c_transcription": "LOCUTOR: Bienvenidos a Relaciones que Inspiran, el espacio donde descubrimos cómo los pequeños gestos pueden transformar la experiencia de nuestros clientes. Hoy hablaremos de acompañar, de quitar miedos... y de cómo diez minutos pueden cambiarlo todo. Para ello está con nosotros Pedro García, gestor con una enorme vocación por acercar la tecnología a todos. Pedro, ¿nos compartes esa historia tan especial?<br>INVITADO (Pedro): Claro. Se trata de un cliente jubilado que tenía desde hace tiempo, pero que nunca usaba la app. Siempre decía que era complicada y que prefería no meterse en líos.<br>LOCUTOR: Algo bastante común, ¿verdad? ¿Qué fue lo que hiciste para cambiar esa percepción?<br>INVITADO (Pedro): Un día decidí proponerle que le dedicáramos unos minutos. Le mostré cómo ver sus movimientos, cómo hacer transferencias... y le expliqué que él llevaba el control.<br>LOCUTOR: ¿Y qué pasó después de esa sesión?<br>INVITADO (Pedro): Que ahora entra a la app cada semana... ¡y me manda emojis cada vez que lo hace! Para mí fue precioso ver cómo algo tan simple le dio autonomía y confianza.<br>LOCUTOR: Qué bonito. En pocas palabras, acompañar también es...<br>INVITADO (Pedro): ...dar herramientas para que el cliente se sienta capaz.<br>LOCUTOR: Gracias Pedro, por esta historia tan inspiradora. Y gracias a todos por escucharnos.<br>Nos encontramos en el próximo episodio de Relaciones que Inspiran.",
                   "c_audio_src": "prj/audios/3-3-podcast.mp3",
                   "c_date": "enero 2026"
                 }
@@ -787,7 +795,7 @@
         {
           "id": 4,
           "icon": "prj/icons/TestLearn-Default.svg",
-          "title": "Situación práctica: Digitalización y cercanía",
+          "title": "Digitalización y cercanía",
           "uncompleted_message": "Antes de avanzar debes enviar tu respuesta",
           "activities": [
             {
@@ -796,7 +804,7 @@
               "content": [
                 {
                   "c_img_src": "/assets/images/logo-duolearn.svg",
-                  "c_text": "<p class='negrita-principal'>SITUACIÓN PRÁCTICA</p>Ha llegado el momento de plantearte una nueva situación práctica. <br>Por supuesto, en esta ocasión con la digitalización."
+                  "c_text": "<p class='negrita-principal'>SITUACIÓN PRÁCTICA</p>Ha llegado el momento de plantearte una nueva situación práctica. <br>Por supuesto, en esta ocasión relativa a la digitalización."
                 }
               ]
             },
@@ -826,7 +834,7 @@
                     }
                   ],
                   "c_feedback_ok": "La innovación llevada a la relación se traduce en un mejor servicio.",
-                  "c_feedback_ko": "¡No es correcto! La innovación llevada a la relación se traduce en un mejor servicio, seamos proactivos y acompañemos al cliente."
+                  "c_feedback_ko": "¡No es correcto! La innovación llevada a la relación se traduce en un mejor servicio."
                 }
               ]
             }
@@ -835,7 +843,7 @@
          {
           "id": 5,
           "icon": "prj/icons/instalearn/Instalearn-Default.png",
-          "title": "La app también puede sonreír",
+          "title": "Innovar no es usar más pantallas, es usar mejor cada contacto",
           "activities": [
             {
               "id": 0,
@@ -849,11 +857,11 @@
                   "m_ratio": "16/9",
                   "c_media": [
                     {
-                      "m_src": "prj/3-5-0.jpg",
+                      "m_src": "prj/3-5-0.png",
                       "c_fullscreen": true
                     }
                   ],
-                  "c_desc": "Innovar no es usar más pantallas, es usar mejor cada contacto.",
+                  "c_desc": "Sin duda!",
                   "c_liked_by_src": "prj/icons/ico-like.svg",
                   "c_liked_by": "Ramón Rodríguez",
                   "c_likes_count": "16",
@@ -898,7 +906,7 @@
                         "u_avatar_src": "prj/avatares/avatar-jorge-ramirez.png",
                         "u_name": "Jorge Ramírez  / Gestor Comercial"
                       },
-                      "cm_content": "Muy cierto. La innovación no es solo tecnología, es cómo usamos esa tecnología para mejorar la experiencia real del cliente",
+                      "cm_content": "Muy cierto. La innovación no es solo tecnología, es cómo usamos esa tecnología para mejorar la experiencia real del cliente.",
                       "cm_days": "hace 2 horas"
                     },
                     {
@@ -934,7 +942,7 @@
               "questions": [
                
                 {
-                  "q_text": "<strong>Detalla aquí tu respuesta:</strong>",
+                  "q_text": "<strong>Pega aquí la respuesta que has obtenido de la IA</strong>",
                   "q_type": "TEXTAREA"
                 }
               ]
@@ -989,7 +997,9 @@
                   },
                   "c_video": {
                     "v_src": "prj/4-1-video.m4v",
-                    "v_poster":"prj/4-1-poster.jpg"
+                    "v_poster":"prj/videos/poster-v.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_desc": "Estar sin invadir",
                   "c_hashtags": [
@@ -1015,8 +1025,10 @@
               "content": [
                 {
                   "c_video": {
-                    "v_src": "prj/Youlearn-asesoramiento.mp4",
-                    "v_poster":"prj/4-1-poster.jpg"
+                    "v_src": "prj/videos/youlearn-4.m4v",
+                    "v_poster":"prj/videos/poster-h.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
                   "c_user": {
                     "u_avatar_src": "prj/icons/youlearn-proactividad.svg",
@@ -1025,7 +1037,7 @@
                   "c_title": "Cómo hacer seguimiento sin parecer insistente",
                   "c_desc":"En este vídeo veremos cómo hacer un seguimiento que el cliente valore positivamente.",
                   "c_views_count": "12.547",
-                  "c_date": "18 ene 2026"
+                  "c_date": "enero 2026"
                 }
               ]
             }
@@ -1044,7 +1056,7 @@
                   "c_img_src": "prj/podcast.jpg",
                   "c_color": "red",
                   "c_title": "La atención postventa vale más que cualquier oferta",
-                  "c_subtitle": "Podcast: \"Relaciones que inspiran\"",
+                  "c_subtitle": "Podcast: \"Relaciones que Inspiran\"",
                   "c_desc": "En el podcast de hoy entrevistamos a Rocío, gestora de BBVA con una clara vocación por cuidar la relación.",
                   "c_transcription": "LOCUTOR: Bienvenidos a Relaciones que Inspiran, el espacio donde descubrimos cómo los pequeños gestos construyen grandes relaciones con nuestros clientes. Hoy hablaremos de seguimiento, de estar presentes después… y de cómo una simple llamada puede marcar la diferencia. Para ello nos acompaña Rocío Suárez, gestora con una clara vocación por cuidar la relación más allá de la operación. Rocío, ¿nos compartes tu historia?<br>INVITADO (Rocío): Claro. Hace un tiempo cerré una operación importante con un cliente. Todo salió bien y, como suele pasar, cada uno siguió con su día a día.<br>LOCUTOR: Hasta aquí, una situación muy habitual. ¿Qué ocurrió después?<br>INVITADA (Rocío): A la semana decidí llamarle, pero no para ofrecer nada. Solo quería saber cómo había ido todo, si se sentía tranquilo y si tenía alguna duda.<br>LOCUTOR: ¿Y cómo reaccionó el cliente?<br>INVITADA (Rocío): Me dijo algo que no se me olvidará: “Gracias, nadie suele preguntar después”. En ese momento entendí que esa llamada valía más que cualquier oferta.<br>LOCUTOR: Qué potente. En pocas palabras, ¿qué aprendiste de esa experiencia?<br>INVITADA (Rocío): Que la atención postventa no es un cierre, es una continuidad. Es demostrar que la relación no termina cuando termina la operación.<br>LOCUTOR: Estar ahí, incluso cuando no hay nada que vender.<br>INVITADA (Rocío): Exacto. Porque es ahí cuando se construye la confianza de verdad.<br>LOCUTOR: Gracias, Rocío, por recordarnos el valor del seguimiento proactivo y continuado. Y gracias a todos por escucharnos. Nos encontramos en el próximo episodio de Relaciones que Inspiran.",
                   "c_audio_src": "prj/audios/4-2-podcast.mp3",
@@ -1057,7 +1069,7 @@
         {
           "id": 3,
           "icon": "prj/icons/instalearn/Instalearn-Default.png",
-          "title": "La app también puede sonreír",
+          "title": "Sello BBVA de Seguimiento Continuado",
           "activities": [
             {
               "id": 0,
@@ -1088,7 +1100,7 @@
         {
           "id": 4,
           "icon": "prj/icons/TestLearn-Default.svg",
-          "title": "Situación práctica: Asesoramiento integral",
+          "title": "Asesoramiento integral",
           "uncompleted_message": "Antes de avanzar debes enviar tu respuesta",
           "activities": [
             {
@@ -1097,7 +1109,7 @@
               "content": [
                 {
                   "c_img_src": "/assets/images/logo-duolearn.svg",
-                  "c_text": "<p class='negrita-principal'>SITUACIÓN PRÁCTICA</p>Nos acercamos al final y es el momento de enfrentarnos a otra situación práctica. <br>En esta ocasión debes ver qué harías tras el cierre de una operación importante."
+                  "c_text": "<p class='negrita-principal'>SITUACIÓN PRÁCTICA</p>Nos acercamos al final y es el momento de enfrentarnos a otra situación práctica. <br>En esta ocasión debes decidir qué harías tras el cierre de una operación importante."
                 }
               ]
             },
@@ -1132,7 +1144,7 @@
         {
           "id": 5,
           "icon": "prj/icons/Learnin-Default.svg",
-          "title": "Asesorar no es ofrecer más opciones, es dar una visión más clara",
+          "title": "El mejor seguimiento no se nota, se siente",
           "description": "",
           "activities": [
              {
@@ -1209,7 +1221,7 @@
               "questions": [
                
                 {
-                  "q_text": "<strong>Detalla aquí tu respuesta:</strong>",
+                  "q_text": "<strong>Pega aquí la respuesta que has obtenido de la IA</strong>",
                   "q_type": "TEXTAREA"
                 }
               ]
@@ -1236,7 +1248,7 @@
               "welcome_message": {
                 "m_avatar": "prj/avatar-carlos.png",
                 "m_autor": "Carlos Sánchez",
-                "m_text": "¡Te doy la bienvenida al curso <strong>Construyendo relaciones duraderas</strong>!",
+                "m_text": "Has llegado al último bloque del módulo 1: ¿Qué hago con el cliente?, del curso <strong>Construyendo relaciones duraderas</strong>!",
                 "m_popover": true
               },
               "default_message": {
@@ -1264,9 +1276,11 @@
                   },
                   "c_video": {
                     "v_src": "prj/5-1-video.m4v",
-                    "v_poster":"prj/5-1-poster.png"
+                    "v_poster":"prj/videos/poster-v.png",
+                    "v_free_navigation":false,
+                    "v_autoplay": true
                   },
-                  "c_desc": "Aprender a construir, no solo a vender",
+                  "c_desc": "De la intención a la acción: cada contacto cuenta",
                   "c_hashtags": [
                     "#bbva #clientes #acompañar #asesorar #relación"
                   ],

@@ -1,7 +1,7 @@
 :root {
     --main-color: #001391;
     --main-color-text: white;
-    --secondary-color: #7d7d7d;
+    --secondary-color: #8BE1E9;
 }
 
 /* LEARNIFY LOGO INICIO */
@@ -288,4 +288,42 @@ display: none!important;
   
     object-fit: fill!important;
    
+}
+
+
+.t-menu .c-course-info__title {
+  margin-bottom: 0px!important;
+}
+
+.c-course-info__subtitle {
+  font-size: 1.4rem!important;
+  font-weight: 500!important;
+  color: var(--secondary-color) !important;
+}
+
+.l-header__copy_subtitle {
+ color: var(--secondary-color) !important;
+}
+
+.p-learnin__comments__avatar {
+   height: 50px!important;
+   width: 50px!important;
+}
+
+.app-learning__lens {
+  display: none !important;
+}
+
+.p-learntok__comment__content, .p-duolearn__option__label__question {
+    flex-shrink: 10000;
+    font-size: 1.5rem!important;
+}
+
+.p-duolearn__label {
+    color: #001391!important;
+}
+
+.p-duolearn__instructions {
+    font-size: 1.3rem!important;
+  color: #8f9094 !important;
 }

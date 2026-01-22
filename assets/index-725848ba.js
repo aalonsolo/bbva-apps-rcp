@@ -8252,7 +8252,7 @@ const _sfc_main$m = {
   }
 };
 const App = /* @__PURE__ */ _export_sfc(_sfc_main$m, [["__scopeId", "data-v-5c837dff"]]);
-const _imports_0$9 = "/assets/images/message-icon.svg";
+const _imports_0$9 = "assets/images/message-icon.svg";
 const _hoisted_1$k = { class: "c-module__icon" };
 const _hoisted_2$k = ["src"];
 const _hoisted_3$j = {
@@ -10839,7 +10839,7 @@ const _sfc_main$b = {
     };
   }
 };
-const _imports_0$3 = "/prj/icons/instalearn/instalearn-long.png";
+const _imports_0$3 = "prj/icons/instalearn/instalearn-long.png";
 var commonjsGlobal = typeof globalThis !== "undefined" ? globalThis : typeof window !== "undefined" ? window : typeof global !== "undefined" ? global : typeof self !== "undefined" ? self : {};
 function getDefaultExportFromCjs(x) {
   return x && x.__esModule && Object.prototype.hasOwnProperty.call(x, "default") ? x["default"] : x;
@@ -13806,8 +13806,8 @@ const _sfc_main$5 = {
     };
   }
 };
-const _imports_1$1 = "/assets/images/icon-answer-done.svg";
-const _imports_2$1 = "/assets/images/icon-answer-error.svg";
+const _imports_1$1 = "assets/images/icon-answer-done.svg";
+const _imports_2$1 = "assets/images/icon-answer-error.svg";
 const DuolearnApp_vue_vue_type_style_index_0_scoped_6ad6dd7a_lang = "";
 const _withScopeId$1 = (n) => (pushScopeId("data-v-6ad6dd7a"), n = n(), popScopeId(), n);
 const _hoisted_1$3 = { class: "l-main" };
@@ -14141,8 +14141,8 @@ const _sfc_main$4 = {
   }
 };
 const DuolearnApp = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-6ad6dd7a"]]);
-const _imports_1 = "/prj/icons/duolearn/tutor_duolearn/pj_acierto.png";
-const _imports_2 = "/prj/icons/duolearn/tutor_duolearn/pj_error.png";
+const _imports_1 = "prj/icons/duolearn/tutor_duolearn/pj_acierto.png";
+const _imports_2 = "prj/icons/duolearn/tutor_duolearn/pj_error.png";
 const _hoisted_1$2 = { class: "l-main" };
 const _hoisted_2$2 = { class: "l-main__container" };
 const _hoisted_3$2 = { class: "l-main__body" };
